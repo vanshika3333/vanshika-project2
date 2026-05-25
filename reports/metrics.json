@@ -1,0 +1,209 @@
+{
+  "Logistic Regression": {
+    "best_cv_f1": 0.672,
+    "best_params": {
+      "classifier__C": 10.0,
+      "classifier__solver": "liblinear"
+    },
+    "test_metrics": {
+      "accuracy": 0.7094,
+      "precision": 0.9016,
+      "recall": 0.6627,
+      "f1": 0.7639,
+      "roc_auc": 0.8264,
+      "confusion_matrix": [
+        [
+          28,
+          6
+        ],
+        [
+          28,
+          55
+        ]
+      ],
+      "classification_report": {
+        "No liver disease": {
+          "precision": 0.5,
+          "recall": 0.8235294117647058,
+          "f1-score": 0.6222222222222222,
+          "support": 34.0
+        },
+        "Liver disease": {
+          "precision": 0.9016393442622951,
+          "recall": 0.6626506024096386,
+          "f1-score": 0.7638888888888888,
+          "support": 83.0
+        },
+        "accuracy": 0.7094017094017094,
+        "macro avg": {
+          "precision": 0.7008196721311475,
+          "recall": 0.7430900070871722,
+          "f1-score": 0.6930555555555555,
+          "support": 117.0
+        },
+        "weighted avg": {
+          "precision": 0.7849236373826538,
+          "recall": 0.7094017094017094,
+          "f1-score": 0.7227207977207977,
+          "support": 117.0
+        }
+      }
+    }
+  },
+  "Random Forest": {
+    "best_cv_f1": 0.8216,
+    "best_params": {
+      "classifier__max_depth": null,
+      "classifier__min_samples_leaf": 1,
+      "classifier__n_estimators": 250
+    },
+    "test_metrics": {
+      "accuracy": 0.7179,
+      "precision": 0.7451,
+      "recall": 0.9157,
+      "f1": 0.8216,
+      "roc_auc": 0.7886,
+      "confusion_matrix": [
+        [
+          8,
+          26
+        ],
+        [
+          7,
+          76
+        ]
+      ],
+      "classification_report": {
+        "No liver disease": {
+          "precision": 0.5333333333333333,
+          "recall": 0.23529411764705882,
+          "f1-score": 0.32653061224489793,
+          "support": 34.0
+        },
+        "Liver disease": {
+          "precision": 0.7450980392156863,
+          "recall": 0.9156626506024096,
+          "f1-score": 0.8216216216216217,
+          "support": 83.0
+        },
+        "accuracy": 0.717948717948718,
+        "macro avg": {
+          "precision": 0.6392156862745098,
+          "recall": 0.5754783841247342,
+          "f1-score": 0.5740761169332598,
+          "support": 117.0
+        },
+        "weighted avg": {
+          "precision": 0.6835595776772246,
+          "recall": 0.717948717948718,
+          "f1-score": 0.6777490206061636,
+          "support": 117.0
+        }
+      }
+    }
+  },
+  "Gradient Boosting": {
+    "best_cv_f1": 0.8307,
+    "best_params": {
+      "classifier__learning_rate": 0.03,
+      "classifier__max_depth": 2,
+      "classifier__n_estimators": 80
+    },
+    "test_metrics": {
+      "accuracy": 0.7094,
+      "precision": 0.7207,
+      "recall": 0.9639,
+      "f1": 0.8247,
+      "roc_auc": 0.7714,
+      "confusion_matrix": [
+        [
+          3,
+          31
+        ],
+        [
+          3,
+          80
+        ]
+      ],
+      "classification_report": {
+        "No liver disease": {
+          "precision": 0.5,
+          "recall": 0.08823529411764706,
+          "f1-score": 0.15,
+          "support": 34.0
+        },
+        "Liver disease": {
+          "precision": 0.7207207207207207,
+          "recall": 0.963855421686747,
+          "f1-score": 0.8247422680412371,
+          "support": 83.0
+        },
+        "accuracy": 0.7094017094017094,
+        "macro avg": {
+          "precision": 0.6103603603603603,
+          "recall": 0.526045357902197,
+          "f1-score": 0.48737113402061855,
+          "support": 117.0
+        },
+        "weighted avg": {
+          "precision": 0.6565796565796567,
+          "recall": 0.7094017094017094,
+          "f1-score": 0.62866331835404,
+          "support": 117.0
+        }
+      }
+    }
+  },
+  "SVM": {
+    "best_cv_f1": 0.6565,
+    "best_params": {
+      "classifier__C": 1.0,
+      "classifier__gamma": "scale",
+      "classifier__kernel": "rbf"
+    },
+    "test_metrics": {
+      "accuracy": 0.7094,
+      "precision": 0.9455,
+      "recall": 0.6265,
+      "f1": 0.7536,
+      "roc_auc": 0.8411,
+      "confusion_matrix": [
+        [
+          31,
+          3
+        ],
+        [
+          31,
+          52
+        ]
+      ],
+      "classification_report": {
+        "No liver disease": {
+          "precision": 0.5,
+          "recall": 0.9117647058823529,
+          "f1-score": 0.6458333333333334,
+          "support": 34.0
+        },
+        "Liver disease": {
+          "precision": 0.9454545454545454,
+          "recall": 0.6265060240963856,
+          "f1-score": 0.7536231884057971,
+          "support": 83.0
+        },
+        "accuracy": 0.7094017094017094,
+        "macro avg": {
+          "precision": 0.7227272727272727,
+          "recall": 0.7691353649893693,
+          "f1-score": 0.6997282608695652,
+          "support": 117.0
+        },
+        "weighted avg": {
+          "precision": 0.8160062160062159,
+          "recall": 0.7094017094017094,
+          "f1-score": 0.7222996407779017,
+          "support": 117.0
+        }
+      }
+    }
+  }
+}
